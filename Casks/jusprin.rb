@@ -1,6 +1,6 @@
 cask "jusprin" do
-  version "2.1.3"
-  sha256 "773b2acfc067bc1fb8c951578a68b84aa45e52d42fbb022a4a99af1d2cc84016"
+  version "2.1.4"
+  sha256 "69fc305ad7271fa66ca6267b632339a7657e59c2e5fba13440ad57739aca025f"
 
   url "https://github.com/TheSpaghettiDetective/JusPrin/releases/download/jusprin/v#{version}/JusPrin_Mac_universal_V#{version}.dmg"
   name "JusPrin"
